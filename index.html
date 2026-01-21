@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 50px;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .box {
+      background-color: #ffffff;
+      padding: 25px 30px;
+      border-radius: 12px;
+      width: 350px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      font-size: 18px;
+      color: #444;
+    }
+
+    .label {
+      color: #0077cc;
+      font-weight: bold;
+      margin-top: 12px;
+      margin-bottom: 5px;
+    }
+
+    .formula {
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Basic Calculator Display</h1>
+
+  <div class="box" id="output"></div>
+
+  <script>
+    let num1 = 10;
+    let num2 = 5;
+
+    let sum = num1 + num2;
+    let difference = num1 - num2;
+    let product = num1 * num2;
+    let quotient = num1 / num2;
+
+    document.getElementById("output").innerHTML =
+      "<div class='label'>Addition</div>" +
+      "<div class='formula'>" + num1 + " + " + num2 + " = " + sum + "</div>" +
+
+      "<div class='label'>Subtraction</div>" +
+      "<div class='formula'>" + num1 + " - " + num2 + " = " + difference + "</div>" +
+
+      "<div class='label'>Multiplication</div>" +
+      "<div class='formula'>" + num1 + " × " + num2 + " = " + product + "</div>" +
+
+      "<div class='label'>Division</div>" +
+      "<div class='formula'>" + num1 + " ÷ " + num2 + " = " + quotient + "</div>";
+  </script>
+
+</body>
+</html>
